@@ -1,6 +1,6 @@
 # 3D stacking with stability reasoning
 
-Mingyu Hao’s COMP2560 project builds on the stacking method proposed by [Ge et al. (2017)](#reference). The project explored how to choose placements using the stack’s overall center of mass, limit stack height and assess robustness.
+Mingyu Hao’s research project builds on the stacking method proposed by [Ge et al. (2017)](#reference). The project explored how to choose placements using the stack’s overall center of mass, limit stack height and assess robustness.
 
 How can a robot arrange several objects on a tray so they stay put when the tray tilts? This C++ planner searches for an order and pose for each object. It checks the geometry of candidate placements and uses CGAL to solve for contact forces. The ROS evaluator tests the resulting stack in Gazebo.
 
