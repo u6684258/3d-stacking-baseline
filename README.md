@@ -1,10 +1,10 @@
 # 3D stacking with stability reasoning
 
-[Read *Stable and Robust: Stacking Objects using Stability Reasoning* (PDF)](3dstacking.pdf)
+Mingyu Hao’s COMP2560 project builds on the stacking method proposed by [Ge et al. (2017)](#reference). The project explored how to choose placements using the stack’s overall center of mass, limit stack height and assess robustness.
 
 How can a robot arrange several objects on a tray so they stay put when the tray tilts? This C++ planner searches for an order and pose for each object. It checks the geometry of candidate placements and uses CGAL to solve for contact forces. The ROS evaluator tests the resulting stack in Gazebo.
 
-This repository archives the **2018 research baseline** from `3d-stacking-master`, credited to **fantastdd**. It contains the planner used by the archived evaluator. It does not include the later COMP2560 extensions or establish which revision produced the paper’s tables.
+This repository preserves the 2018 C++ baseline and ROS evaluator used as a starting point. The archived files lack the revision history needed to identify which later changes are present.
 
 ## Follow a stacking run
 
@@ -38,6 +38,12 @@ The first argument is the tilt angle. The second points to a directory containin
 - The wrapper sets a 10-second CPU time budget. The paper reports a five-minute limit per instance. Treat the archived defaults as development settings.
 - The archive keeps the ROS evaluation path and omits compiled programs, backups, unrelated projects and obsolete test targets. Machine-specific build and launch paths were replaced with relative or ROS package paths.
 
-## Attribution
+## Reference
 
-The original source carries a 2016 copyright notice for fantastdd. See the preserved [BSD 3-Clause license](LICENSE) for redistribution terms. The paper is included separately and remains subject to its authors’ rights.
+Xiaoyu Ge, Jochen Renz, Nichola Abdo, Wolfram Burgard, Christian Dornhege, Matthew Stephenson and Peng Zhang (2017). [*Stable and Robust: Stacking Objects using Stability Reasoning*](3dstacking.pdf). IJCAI 2017 Workshop on Human-Robot Engagement in the Home, Workplace and Public Spaces, Melbourne, Australia.
+
+[Workshop program](https://ijcaihumanrobotengagement.webnode.page/program/) · [Original workshop proceedings (PDF)](https://5f81810e9c.cbaul-cdnwnd.com/fdf458148e131f75b11774eae3812fe6/200000015-13ded14d8c/IJCAI%20Human-Robot%20Engagement%20Workshop%202017%20Proceeding.pdf?ph=5f81810e9c)
+
+## License
+
+See the [BSD 3-Clause license](LICENSE) for the source code’s copyright notice and redistribution terms. The paper remains subject to its authors’ rights.
